@@ -101,7 +101,6 @@ Development is structured using Agile/Scrum methodologies. For a detailed breakd
 
 ## 🛡️ License & Acknowledgements
 
-- **License:** This project is licensed under the MIT License.
 - **Acknowledgements:** Special thanks to Graphic Era Hill University, School of Computer Applications, and mentors for support making this project possible.
 
 ---
