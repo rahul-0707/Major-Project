@@ -1,0 +1,70 @@
+School of Computer Applications  
+Graphic Era Hill University  
+ 
+Project Topic Proposal Form  
+ 
+ Student Details  
+Field  Information  
+Name(s) of Student(s)  Rahul Singh Parihar  
+University Roll No(s)   2401212  
+Section  MCA 'D'  
+Contact Email  ronaldorahul49@gmail.com  
+Contact Number  8126037266  
+ 
+ Project Details  
+  
+Tentative Title of the Project  AI-Powered Mental 
+Health Check -in 
+Broad Area of Project  AI (Natural Language 
+Processing)  
+ 
+ Problem Statement  
+The modern digital landscape, while connecting us, has also led to an increase in 
+feelings of isolation and stress.  
+Many individuals struggle with mental well -being but may not have easy access to a 
+safe space for self -reflection.  
+The problem is the lack of a private, non -judgmental tool that can provide simple, 
+insightful feedback on one's emotional state, encouraging self -awareness and serving 
+as a starting point for better mental health management.  
+ 
+Objective and Significance  
+The main objective of this project is to create a web -based application that allows a 
+user to journal their thoughts and feelings in a private digital space. The application will 
+use AI to analyze the text and provide a simple, high -level sentiment report.  
+This project is significant because it provides a practical, user -friendly tool that 
+promotes mental wellness through self -reflection and encourages a better 
+understanding of one's emotional patterns.  
+ 
+Expected Outcomes  
+• A web application with a secure login system for user privacy.  
+• A user interface with a text editor to write journal entries.  
+• An AI backend that processes text and provides a sentiment analysis report 
+(positive, negative, or neutral).  
+• A simple dashboard that visualizes sentiment trends over time.  
+ 
+ Tools, Technologies, and Methodologies Proposed  
+Component  Tools/Technologies  
+Frontend  HTML, CSS, JavaScript (React for UI)  
+Backend  Python (Flask framework), SQLite 
+database  
+AI Libraries  TextBlob or Hugging Face Pre -
+trained model  
+  
+Methodologies  
+• Agile/Scrum: An iterative development approach to build and test features.  
+• Sentiment Analysis: Using NLP models to classify emotional tone of entries.  
+• Data Visualization: JavaScript libraries to create charts for sentiment trends.  
+ 
+ Project Type  
+Major Project  
+ 
+Mentor Details  
+Field  Information  
+Name of Preferred Mentor  ______________________  
+Mentor’s Signature (Acceptance of 
+Supervision)  ______________________  
+ 
+Student Signatures  
+_________ ______________ - ________________________  
+ 
+ 

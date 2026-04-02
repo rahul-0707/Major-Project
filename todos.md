@@ -1,47 +1,42 @@
-# Project Roadmap: Mental Health AI Major Project
+# Project Roadmap: AI-Powered Mental Health Check-in
 
-## 1. Project Setup
-- [ ] Initialize repository and folder structure
-- [ ] Set up environment with required technologies (as per PDF)
-- [ ] Install all necessary dependencies
+This roadmap is structured using the **Agile/Scrum** methodology described in the project proposal. The project is divided into iterative sprints to ensure a functional Minimum Viable Product (MVP) is achieved early and refined continuously.
 
-## 2. Data Collection & Preprocessing
-- [ ] Gather mental health datasets (as specified)
-- [ ] Clean and preprocess data
-- [ ] Perform exploratory data analysis
+## Sprint 1: Project Setup, Basic UI, and Database Configuration
+- [ ] Initialize repository and folder structure (`backend/` and `frontend/`)
+- [ ] Set up Python virtual environment and install Flask/SQLite dependencies
+- [ ] Initialize React frontend application (`npx create-react-app frontend` or Vite)
+- [ ] Design the SQLite Database Schema (Users table, JournalEntries table)
+- [ ] Build the basic React User Interface (Login Screen, Text Editor layout)
 
-## 3. Model Development
-- [ ] Select and implement AI/ML models (as per PDF)
-- [ ] Train models on preprocessed data
-- [ ] Evaluate model performance
-- [ ] Optimize and tune models
+## Sprint 2: Backend API & Data Persistence
+- [ ] Develop Flask API RESTful endpoints (GET/POST)
+- [ ] Implement user authentication route (mock/simple login initially)
+- [ ] Create the `/api/journal` POST route to receive text from the React frontend
+- [ ] Connect Flask to SQLite to securely INSERT new journal entries
+- [ ] Make a GET route to retrieve past journal entries for the logged-in user
 
-## 4. Backend/API Development
-- [ ] Set up backend using specified technology
-- [ ] Create API endpoints for model inference
-- [ ] Integrate model with backend
+## Sprint 3: AI & Sentiment Analysis Integration
+- [ ] Install NLP library (TextBlob or Hugging Face Transformers)
+- [ ] Create Python utility scripts in `ai_models/` to process journal text
+- [ ] Integrate sentiment analysis into the Flask POST route (evaluate before saving entry)
+- [ ] Update SQLite schema (if necessary) to ensure `sentiment_score` is stored along with text
+- [ ] Test the backend processing to ensure it returns Positive/Negative/Neutral correctly
 
-## 5. Frontend Development
-- [ ] Set up frontend using specified technology
-- [ ] Design and implement user interface
-- [ ] Connect frontend to backend APIs
-- [ ] Add user authentication (if required)
+## Sprint 4: Data Visualization Dashboard (React)
+- [ ] Install a frontend charting library in React (e.g., Chart.js or Recharts)
+- [ ] Create a Dashboard component in React
+- [ ] Fetch the user's historical journal entries and sentiment scores via the Flask GET route
+- [ ] Render a time-series chart showing sentiment trends over time
+- [ ] Add basic UI feedback (toast notifications on successful journal submit)
 
-## 6. Testing & Validation
-- [ ] Unit and integration testing (backend & frontend)
-- [ ] User acceptance testing
-- [ ] Model validation with real data
-
-## 7. Deployment
-- [ ] Prepare deployment scripts/configuration
-- [ ] Deploy backend and frontend (as per PDF tech stack)
-- [ ] Monitor and maintain deployed application
-
-## 8. Documentation & Finalization
-- [ ] Write technical documentation
-- [ ] Prepare user manual
-- [ ] Final project review and polish
+## Sprint 5: Testing, Polish & Documentation
+- [ ] Perform Unit testing on Flask API routes
+- [ ] Validate Sentiment Analysis accuracy with sample journal texts
+- [ ] Perform UI testing to ensure responsiveness across desktop and mobile views
+- [ ] Write detailed code comments and finalize the Project Report
+- [ ] Prepare deployment materials (if hosting is required)
 
 ---
 
-> **Note:** All steps and tools will strictly follow the technologies and guidelines from the provided PDF.
+> **Note:** Development strictly follows the *AI-Powered Mental Health Check-in* PDF guidelines, maintaining focus on journaling and privacy using Flask, React, SQLite, and NLP.

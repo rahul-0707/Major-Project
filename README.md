@@ -1,16 +1,15 @@
 <div align="center">
 
-# 🧠 Mental Health AI Platform
-**A Next-Generation AI-Powered Mental Health Analysis and Support System**
+# 🧠 AI-Powered Mental Health Check-in
+**A Private, Journaling-Based Sentiment Analysis Platform**
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-TensorFlow%20%7C%20PyTorch-orange)](https://tensorflow.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
+[![Flask](https://img.shields.io/badge/Flask-Backend-000000?logo=flask)](https://flask.palletsprojects.com/)
 [![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)](https://reactjs.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Status](https://img.shields.io/badge/Status-In%20Development-success)](#)
+[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite)](https://sqlite.org/index.html)
+[![AI: NLP](https://img.shields.io/badge/AI-NLP%20(TextBlob%2FHuggingFace)-orange)](https://huggingface.co/)
 
-*Empowering well-being through intelligent, data-driven mental health insights.*
+*Empowering well-being through intelligent, private self-reflection and emotional tracking.*
 
 ---
 
@@ -18,41 +17,41 @@
 
 ## 📖 Overview
 
-The **Mental Health AI Platform** is a comprehensive solution developed to detect, analyze, and support mental health conditions using natural language processing (NLP), state-of-the-art machine learning models, and a user-friendly interface. Designed as a major academic project, it bridges the gap between technological innovation and psychological well-being.
+The **AI-Powered Mental Health Check-in** is a web-based application designed to provide users with a private, non-judgmental digital space to journal their thoughts and feelings. Utilizing Artificial Intelligence and Natural Language Processing (NLP), the application analyzes journal entries to provide simple, actionable sentiment feedback. By empowering users to track their emotional trends over time, this tool encourages self-awareness and serves as a starting point for better mental health management in an increasingly stressful digital landscape.
 
 ## ✨ Key Features
 
-- 💬 **Conversational AI Chatbot:** Empathetic and context-aware chat interface for real-time support.
-- 📊 **Sentiment & Emotion Analysis:** Analyzes user input to detect signs of stress, anxiety, or depression.
-- 📈 **Predictive Analytics:** Monitors behavioral trends over time to provide actionable insights.
-- 🔒 **Privacy-First Architecture:** Secure, anonymized data processing ensuring complete user confidentiality.
-- 🌐 **Seamless Integration:** RESTful API backend communicating with a responsive, modern web dashboard.
+- 📝 **Private Digital Journal:** A secure, intuitive text editor where users can safely log their daily thoughts.
+- 🤖 **AI-Powered Sentiment Analysis:** Automatically classifies the emotional tone of entries (Positive, Negative, or Neutral) using advanced NLP models.
+- 📊 **Visual Dashboard:** Beautiful, interactive charts (via React/JavaScript libraries) to visualize sentiment trends over weeks or months.
+- 🔒 **Secure Authorization:** Login system ensuring complete user privacy and data separation.
+- 🗄️ **Local Data Storage:** SQLite integration to ensure journals remain private and are not processed securely without third-party data tracking.
 
-## 🏗️ Project Architecture
+## 🏗️ Project Architecture & Tech Stack
 
-```mermaid
-graph TD
-    A[Client User Interface] -->|REST API| B(Backend Server)
-    B --> C{AI / ML Engine}
-    C -->|NLP / Sentiment| D[Transformer Models]
-    C -->|Prediction| E[Behavioral Analytics]
-    B --> F[(Secure Database)]
-```
+This project strictly adheres to the approved project proposal requirements:
 
-> **Note:** The architecture strictly adheres to the guidelines and technological requirements set forth in the project specification PDF.
+### **Frontend**
+- **HTML, CSS, JavaScript**
+- **React:** Used to build a responsive, dynamic Single Page Application (SPA), providing seamless transitions between the journal editor and the visualization dashboard.
+
+### **Backend**
+- **Python (Flask Framework):** A lightweight and efficient backend to handle API routing securely.
+- **SQLite Database:** A reliable, zero-config relational database for storing user credentials and linking them to their secure journal entries.
+
+### **AI / Machine Learning**
+- **TextBlob / Hugging Face Pre-trained Models:** Used for state-of-the-art Natural Language Processing (NLP) to deduce sentiment polarity without the need to train complex models from scratch.
 
 ## 📁 Repository Structure
 
 ```text
 📦 Major-Project
- ┣ 📂 api/          # Backend API services (FastAPI/Flask)
- ┣ 📂 data/         # Raw and preprocessed datasets (Ignored in Git)
- ┣ 📂 models/       # Saved PyTorch/TensorFlow models & training scripts
- ┣ 📂 notebooks/    # Jupyter notebooks for exploratory data analysis (EDA)
- ┣ 📂 src/          # Core source code (Data pipelines, model classes)
- ┣ 📂 tests/        # Unit and integration tests
- ┣ 📜 README.md     # Project documentation
- ┗ 📜 todos.md      # Detailed roadmap and task list
+ ┣ 📂 backend/         # Flask API services & SQLite DB configuration
+ ┣ 📂 frontend/        # React application (UI, state management, charts)
+ ┣ 📂 ai_models/       # NLP Sentiment analysis scripts (TextBlob/HuggingFace wrappers)
+ ┣ 📂 tests/           # Unit and integration testing
+ ┣ 📜 README.md        # Project documentation
+ ┗ 📜 todos.md         # Agile/Scrum sprint breakdown & tasks
 ```
 
 ## 🚀 Getting Started
@@ -61,10 +60,9 @@ graph TD
 
 Ensure you have the following installed to run the platform locally:
 - **Python 3.9** or higher
-- **Node.js & npm** (for frontend dependencies)
-- **Git**
+- **Node.js & npm** (for frontend development)
 
-### Installation
+### Backend Setup (Flask)
 
 1. **Clone the repository:**
    ```bash
@@ -72,32 +70,41 @@ Ensure you have the following installed to run the platform locally:
    cd Major-Project
    ```
 
-2. **Set up the virtual environment:**
+2. **Set up the virtual environment & install dependencies:**
    ```bash
    python -m venv .venv
-   source .venv/bin/activate  # On Windows, use `.venv\Scripts\activate`
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   pip install -r backend/requirements.txt
    ```
 
-3. **Install dependencies:**
+3. **Run the Flask server:**
    ```bash
-   pip install -r requirements.txt
+   python backend/app.py
    ```
 
-4. **Run the backend server:**
+### Frontend Setup (React)
+
+1. **Navigate to the frontend folder:**
    ```bash
-   python -m api.main
+   cd frontend
    ```
 
-## 🗺️ Roadmap & Progress
+2. **Install dependencies and start development server:**
+   ```bash
+   npm install
+   npm start
+   ```
 
-We are actively developing this platform. For a detailed breakdown of tasks, milestones, and what's currently in progress, please refer to our [todos.md](./todos.md).
+## 🗺️ Roadmap & Agile Sprints
+
+Development is structured using Agile/Scrum methodologies. For a detailed breakdown of sprints, milestones, and what's currently in progress, please refer to our [todos.md](./todos.md).
 
 ## 🛡️ License & Acknowledgements
 
 - **License:** This project is licensed under the MIT License.
-- **Acknowledgements:** Special thanks to the faculty, mentors, and the open-source community for making this project possible.
+- **Acknowledgements:** Special thanks to Graphic Era Hill University, School of Computer Applications, and mentors for support making this project possible.
 
 ---
 <div align="center">
-  <i>Developed with ❤️ for better Mental Health.</i>
+  <i>Developed with ❤️ for better Mental Health by Rahul Singh Parihar.</i>
 </div>
